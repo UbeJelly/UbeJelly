@@ -28,8 +28,7 @@ Jam games
 ---
 
 <p align="center">
-    <img src="https://skillicons.dev/icons?i=godot,github,windows,obsidian,vscodium" />
-    <img src="https://skillicons.dev/icons?i=rust,html,javascript,css,cpp" />
+    <img src="https://skillicons.dev/icons?i=godot,github,windows,obsidian,vscodium,rust,html,javascript,css,cpp" />
 </p>
 
 ---
