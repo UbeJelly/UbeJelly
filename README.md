@@ -25,12 +25,16 @@ Jam games
 - [Gravity Shift](https://github.com/UbeJelly/Gravity-Shift) - `1 button` `puzzle` `2d platformer` control gravity and solve levels
 - [Snake](https://github.com/UbeJelly/Snake) - `retro` `classic` `casual` modern recreation of the classic snake game
 
+Mods
+
+- [Konata 64](https://github.com/UbeJelly/Konata_64) - `konata` `lucky star` `celeste` `lowpoly` player for Celeste 64
+
 ---
+
+<p></p>
 
 <p align="center">
     <img src="https://skillicons.dev/icons?i=godot,github,windows,obsidian,vscodium,rust,html,javascript,css,cpp" />
 </p>
-
----
 
 <p align="center">☕ x 💜</p>
